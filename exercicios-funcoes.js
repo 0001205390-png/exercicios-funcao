@@ -40,6 +40,11 @@ function ehNumeroPar (numero){
 const resposta = ehNumeroPar(8)
 console.log (resposta)
 
+function gerarBoasVindas(nome){
+ console.log(`Olá, ${nome} ! Bem-vindo(a) ao SENAI`)
+}
+gerarBoasVindas("Mariana")
+
 /* ==========================================================================
    BLOCO 2: PARÂMETROS, ARGUMENTOS & VALORES PADRÃO (DEFAULT PARAMETERS)
    ==========================================================================
@@ -63,8 +68,22 @@ console.log (resposta)
    ========================================================================== */
 
 // Escreva o código do Bloco 2 abaixo:
+const calcularTotalComFrete = function(produto,frete = 15.00){
+   return produto + frete
+}
+console.log (calcularTotalComFrete(10,25))
 
+const formatarMoeda = function(valor,simbolo="R$"){
+   return (`${simbolo} ${valor}`)
+}
+console.log(formatarMoeda (15,"USD"))
 
+function calcularMediaTrimestre (nota1,nota2,nota3=0){
+const soma = nota1 + nota2 + nota3
+const media = soma / 3
+return media
+}
+console.log (calcularMediaTrimestre(20,15))
 
 
 
@@ -85,8 +104,16 @@ console.log (resposta)
    ========================================================================== */
 
 // Escreva o código do Bloco 3 abaixo:
+const aplicarDesconto = function(valorOriginal,desconto){
+   return (desconto * valorOriginal) / 100
+}
+console.log(aplicarDesconto(200,15))
 
-
+const validarTamanhoSenha = function(senha = ""){
+   const resultadoSenha = senha.length >=8
+   return resultadoSenha
+}
+console.log(validarTamanhoSenha("senhaSegura2026"))
 
 
 
@@ -110,5 +137,11 @@ console.log (resposta)
    ========================================================================== */
 
 // Escreva o código do Bloco 4 abaixo:
+const calcularDobro = (num) => num * 2
+console.log (calcularDobro(48))
 
+const minutosParaSegundos = (minutos) => minutos * 60
+console.log(minutosParaSegundos(5))
 
+const saudacaoExpress = (nom) => `Olá, ${nom}! Seja bem-vindo(a).`
+console.log(saudacaoExpress("Mariana"))
